@@ -49,7 +49,7 @@ comparison with 0 divergences (the harness requires your own Java-side sources).
 
 ```toml
 [dependencies]
-ik-analyzer-rs = "1.3.0"
+ik-analyzer-rs = "1.3.1"
 ```
 
 ```rust

@@ -1,6 +1,6 @@
 # ik-analyzer-rs Usage Manual
 
-> Applies to **ik-analyzer-rs 1.3.0**. All API names and signatures are verified against the
+> Applies to **ik-analyzer-rs 1.3.1**. All API names and signatures are verified against the
 > source (`src/`, `python/src/`, `src/bin/`).
 > This library is an independent implementation built on the analysis-ik baseline; its default
 > output reflects product decisions (and may improve on the original). Compatibility with
@@ -67,7 +67,7 @@ Add to `Cargo.toml`:
 
 ```toml
 [dependencies]
-ik-analyzer-rs = "1.3.0"
+ik-analyzer-rs = "1.3.1"
 ```
 
 > Note: the `[lib]` name inside the repository is `ik_analyzer`, while the published crate name
@@ -738,8 +738,8 @@ result = tok.segment_batch(["第一条文本", "第二条文本", "第三条文�
 
 ```python
 import ik_analyzer
-print(ik_analyzer.__version__)   # '1.3.0' (core library version)
-print(ik_analyzer.__binding_version__)  # '1.3.0' (this Python binding's version)
+print(ik_analyzer.__version__)   # '1.3.1' (core library version)
+print(ik_analyzer.__binding_version__)  # '1.3.1' (this Python binding's version)
 ```
 
 ---

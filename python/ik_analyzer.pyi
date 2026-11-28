@@ -62,7 +62,7 @@ class Tokenizer:
     def segment_batch(self, texts: List[str]) -> List[List[str]]: ...
 
 __version__: str
-"""**核心库**版本（如 "1.3.0"）"""
+"""**核心库**版本（如 "1.3.1"）"""
 
 __binding_version__: str
 """Python 绑定 crate 自身的版本"""

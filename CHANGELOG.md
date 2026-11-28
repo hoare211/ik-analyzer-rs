@@ -6,6 +6,19 @@
 > 按当时语境原样保留。自 1.3.0 起定位已调整为：以 analysis-ik 为实现基准的独立 Rust 实现，
 > 默认输出是产品决策，与 u6 的行为一致由 `Config::u6_parity` 显式、按需开启。
 
+## [1.3.1] - 2026-11-28
+
+### Fixed
+
+- 将 Rust MSRV 从 1.85 校正为 1.86，与 `criterion 0.8` 的 `rust-version` 约束一致；
+  同步 CI、贡献指南、Issue 模板和 README。
+
+### Changed
+
+- 新增 tag 触发的三平台发布工作流：crates.io 与 PyPI 使用 Trusted Publishing，
+  GitHub Release 汇总 crate、sdist 和各平台 wheel。
+- 将 `.env` 加入 `.gitignore`，防止发布凭据进入 Git 或发布制品。
+
 ## [1.3.0] - 2026-10-12
 
 > 本版本为项目**首次公开发布**，公开仓库的历史从本版本开始。
