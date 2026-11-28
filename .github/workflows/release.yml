@@ -76,10 +76,10 @@ jobs:
       - uses: PyO3/maturin-action@v1
         with:
           command: build
-          manifest-path: python/Cargo.toml
+          working-directory: python
           target: ${{ matrix.target }}
           manylinux: ${{ matrix.manylinux }}
-          args: --release --locked --out dist
+          args: --release --locked --out ../dist
       - uses: actions/upload-artifact@v4
         with:
           name: wheels-${{ matrix.target }}-${{ runner.os }}
