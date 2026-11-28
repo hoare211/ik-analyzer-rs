@@ -58,7 +58,7 @@ jobs:
           - os: windows-latest
             target: x64
             manylinux: "off"
-          - os: macos-15-intel
+          - os: macos-latest
             target: x86_64
             manylinux: "off"
           - os: macos-latest
@@ -105,6 +105,7 @@ jobs:
   publish-crates:
     name: Publish to crates.io
     needs: verify
+    runs-on: ubuntu-latest
     environment: cratesio
     permissions:
       contents: read
@@ -117,6 +118,7 @@ jobs:
   publish-pypi:
     name: Publish to PyPI
     needs: [verify, build-wheels, build-sdist]
+    runs-on: ubuntu-latest
     environment: pypi
     permissions:
       contents: read
@@ -139,6 +141,7 @@ jobs:
   github-release:
     name: Create GitHub Release
     needs: [verify, build-wheels, build-sdist, publish-crates, publish-pypi]
+    runs-on: ubuntu-latest
     permissions:
       contents: write
     steps:
